@@ -13,8 +13,9 @@
 | :--: | :------------------------: | :-------: |
 |  1   | Sharan Venkatesh, 211ME344 |   NITK    |
 |  2   |  Shreyas Singh, 211ME346   |   NITK    |
-|  3   |          Akshaya           |   NITK    |
-|  4   |      Anusha B Salian       |   NITK    |
+|  3   |          Vismaya M Kumar           |   NITK    |
+|  4   |          Akshaya           |   NITK    |
+|  5   |      Anusha B Salian       |   NITK    |
 
 ### Content Developers:
 
