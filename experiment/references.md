@@ -15,10 +15,10 @@
     Developer : Dr. K V Gangadharan | NITK</br></br>
     Contributors :
   <ul style="list-style-type: none;">
-    <li></li>
     <li>Sibeesh P.P | NITK</li>
     <li>Sharan Venkatesh, 211ME344 | NITK </li>
     <li>Shreyas Singh, 211ME346 | NITK </li>
+    <li>Vismaya M Kumar | NITK</li>
     <li>Akshaya | NITK</li>
     <li>Anusha B Salian | NITK</li>
   </ul></td>
